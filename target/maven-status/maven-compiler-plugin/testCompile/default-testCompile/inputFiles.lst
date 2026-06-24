@@ -1,0 +1,6 @@
+/home/george/washify/backend/autowash-finder/src/test/java/com/washify/api/core/service/DashboardServiceTest.java
+/home/george/washify/backend/autowash-finder/src/test/java/com/washify/api/infrastructure/security/JwtUtilsTest.java
+/home/george/washify/backend/autowash-finder/src/test/java/com/washify/api/core/service/BookingServiceTest.java
+/home/george/washify/backend/autowash-finder/src/test/java/com/washify/api/core/service/ReviewServiceTest.java
+/home/george/washify/backend/autowash-finder/src/test/java/com/washify/api/core/service/WashStationServiceTest.java
+/home/george/washify/backend/autowash-finder/src/test/java/com/washify/api/core/service/AuthServiceTest.java
