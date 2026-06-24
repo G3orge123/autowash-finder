@@ -1,7 +1,10 @@
 package com.washify.api.core.service;
 
+import com.washify.api.core.domain.Role;
+import com.washify.api.core.domain.RoleType;
 import com.washify.api.core.domain.User;
 import com.washify.api.core.dto.RegisterRequest;
+import com.washify.api.infrastructure.repository.RoleRepository;
 import com.washify.api.infrastructure.repository.UserRepository;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -18,6 +21,7 @@ import static org.mockito.Mockito.*;
 class AuthServiceTest {
 
     @Mock private UserRepository userRepository;
+    @Mock private RoleRepository roleRepository;
     @Mock private PasswordEncoder passwordEncoder;
 
     @InjectMocks
@@ -30,8 +34,12 @@ class AuthServiceTest {
                 "test@mail.com", "pass123", "Ion", "Popescu", "0722", "USER", null
         );
 
+        Role role = new Role();
+        role.setName(RoleType.ROLE_USER);
+
         when(userRepository.existsByEmail(anyString())).thenReturn(false);
         when(passwordEncoder.encode(anyString())).thenReturn("encryptedPass");
+        when(roleRepository.findByName(RoleType.ROLE_USER)).thenReturn(java.util.Optional.of(role));
 
         // When
         authService.register(request);

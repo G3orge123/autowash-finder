@@ -13,14 +13,16 @@ import java.util.List;
 @Repository
 public interface BookingRepository extends JpaRepository<Booking, Long> {
 
-
     @Query("SELECT b FROM Booking b WHERE b.service.washStation.id = :stationId " +
+            "AND b.status <> com.washify.api.core.domain.BookingStatus.CANCELLED " +
             "AND ((b.startTime < :end AND b.endTime > :start))")
     List<Booking> findOverlappingBookings(
             @Param("stationId") Long stationId,
             @Param("start") LocalDateTime start,
             @Param("end") LocalDateTime end);
 
+    @Query("SELECT b FROM Booking b WHERE b.customer.email = :email ORDER BY b.startTime DESC")
+    List<Booking> findByCustomerEmail(@Param("email") String email);
 
     @Query("SELECT SUM(b.totalPrice) FROM Booking b WHERE b.service.washStation.id = :stationId AND b.status = :status")
     Double getRevenueByStatus(@Param("stationId") Long stationId, @Param("status") BookingStatus status);

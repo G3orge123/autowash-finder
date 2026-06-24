@@ -1,0 +1,6 @@
+com/washify/api/infrastructure/security/JwtUtilsTest.class
+com/washify/api/core/service/AuthServiceTest.class
+com/washify/api/core/service/BookingServiceTest.class
+com/washify/api/core/service/WashStationServiceTest.class
+com/washify/api/core/service/ReviewServiceTest.class
+com/washify/api/core/service/DashboardServiceTest.class
