@@ -1,7 +1,7 @@
 # AutoWash-Finder - Car Wash Locator Platform
 
 ## Project Description
-AutoWash-Finder is an interactive web application (MVP) that centralizes information about car washes in Romania, with a strong focus on the self-service segment. The platform allows users to quickly find the nearest car wash based on specific filters, while offering owners an admin panel to manage their online presence and attract more customers.
+AutoWash-Finder is an interactive web application (MVP) that centralizes information about car washes in Romania, with a strong focus on the custom-service segment. The platform allows users to quickly find the nearest car wash based on specific filters, while offering owners an admin panel to manage their online presence and attract more customers.
 
 ## Core Features (MVP)
 
